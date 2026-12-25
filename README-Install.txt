@@ -38,3 +38,14 @@ Repository files required at the root:
 - README-Install.txt
 - icons/icon-192.png
 - icons/icon-512.png
+
+
+LATEST UPDATE – REPEATING ROW SERIAL NUMBERS
+- Point 19 shift rows are numbered Shift No. 1, Shift No. 2, etc., based on the selected shift count.
+- Repeating rows in Points 23, 24, 30, 33, 39, 45, 57–62, 66–68, 79, 80, 86 and 87 show serial numbers and renumber after rows are added or removed.
+- Points 48, 51, 52, 53 and 54 show Meeting No. for each meeting.
+- Point 71 and Dormitory Point D7 show Drill No. for each drill.
+- Point 72 and Dormitory Point D8 display fire-safety equipment as individual numbered items, one below another. Additional equipment can still be added.
+- Certification Details displays a serial number for each certification entry.
+
+After replacing the files in GitHub, refresh the application. The service worker cache version has been updated to help browsers load the new version.
